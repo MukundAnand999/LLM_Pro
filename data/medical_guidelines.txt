@@ -1,0 +1,19 @@
+Fever Management:
+Fever is defined as body temperature above 38°C.
+Red flags include persistent fever above 3 days, chest pain, difficulty breathing, confusion, and severe weakness.
+Initial management includes hydration, paracetamol, and monitoring.
+
+Chest Pain Evaluation:
+Chest pain may indicate serious conditions such as myocardial infarction or pulmonary embolism.
+Red flags include severe chest pain, sweating, shortness of breath, radiating pain to left arm, and dizziness.
+Immediate referral is recommended if red flags are present.
+
+Headache Assessment:
+Headache with fever may indicate infection.
+Red flags include neck stiffness, altered consciousness, vomiting, and neurological deficits.
+Persistent severe headache requires evaluation.
+
+General Triage Guidelines:
+HIGH RISK: Severe chest pain, breathing difficulty, neurological symptoms.
+MEDIUM RISK: Persistent fever > 3 days, moderate chest discomfort.
+LOW RISK: Mild symptoms, no red flags.
